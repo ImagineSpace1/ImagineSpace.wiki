@@ -12,6 +12,8 @@ a) This application does not provide, sell, rent, share or trade your personal i
 
 b) This application also does not allow any third party to collect, edit, sell or distribute your personal information by any means. Any user of this application platform who engages in the above activities, once found, the application has the right to immediately terminate the service agreement with the user.
 c) For the purpose of serving the User, the App may use the information you use to provide you with information of interest to you, including but not limited to, to send you product and service information, or to share information with the App Partner so that they may You send information about its products and services (the latter requires your prior consent).
+d) This application will use part of AI technology to assist the generation of wallpaper.
+
 3. Information disclosure
 In the following circumstances, this application will disclose your personal information in whole or in part according to your personal wishes or the law:
 a) disclose to third parties with your prior consent;
